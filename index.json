@@ -1,0 +1,178 @@
+{
+  "book": "nce2",
+  "version": "new",
+  "shard": 0,
+  "count": 17,
+  "videos": [
+    {
+      "file": "videos/lesson001.mp4",
+      "poster": "posters/lesson001.jpg",
+      "lesson": 1,
+      "duration": 83.523,
+      "w": 2560,
+      "h": 1440,
+      "size": 43352853,
+      "md5": "704b6e83c7c92d7f1863ae52521c3349"
+    },
+    {
+      "file": "videos/lesson002.mp4",
+      "poster": "posters/lesson002.jpg",
+      "lesson": 2,
+      "duration": 84.057,
+      "w": 2560,
+      "h": 1440,
+      "size": 53762053,
+      "md5": "829993fe4e60d342629bf91267d84bd0"
+    },
+    {
+      "file": "videos/lesson003.mp4",
+      "poster": "posters/lesson003.jpg",
+      "lesson": 3,
+      "duration": 76.757,
+      "w": 2560,
+      "h": 1440,
+      "size": 55308747,
+      "md5": "1a36620ee70a1230a0d3c7e4bcee92aa"
+    },
+    {
+      "file": "videos/lesson004.mp4",
+      "poster": "posters/lesson004.jpg",
+      "lesson": 4,
+      "duration": 77.79,
+      "w": 2560,
+      "h": 1440,
+      "size": 49468430,
+      "md5": "741bf236a575b8f72fa2e68218af766f"
+    },
+    {
+      "file": "videos/lesson005.mp4",
+      "poster": "posters/lesson005.jpg",
+      "lesson": 5,
+      "duration": 79.923,
+      "w": 2560,
+      "h": 1440,
+      "size": 50808276,
+      "md5": "9df30685260b9a1541ea524967b33380"
+    },
+    {
+      "file": "videos/lesson006.mp4",
+      "poster": "posters/lesson006.jpg",
+      "lesson": 6,
+      "duration": 79.423,
+      "w": 2560,
+      "h": 1440,
+      "size": 53977363,
+      "md5": "9cbb8092ca0da5a71a43b413273ad40c"
+    },
+    {
+      "file": "videos/lesson007.mp4",
+      "poster": "posters/lesson007.jpg",
+      "lesson": 7,
+      "duration": 77.023,
+      "w": 2560,
+      "h": 1440,
+      "size": 46935733,
+      "md5": "cf2cf0e5e99ed86c7daff14554e0c8e0"
+    },
+    {
+      "file": "videos/lesson008.mp4",
+      "poster": "posters/lesson008.jpg",
+      "lesson": 8,
+      "duration": 70.357,
+      "w": 2560,
+      "h": 1440,
+      "size": 54572663,
+      "md5": "15a09de465687258c644ca7a076902e2"
+    },
+    {
+      "file": "videos/lesson009.mp4",
+      "poster": "posters/lesson009.jpg",
+      "lesson": 9,
+      "duration": 81.623,
+      "w": 2560,
+      "h": 1440,
+      "size": 52311685,
+      "md5": "91ea87c9017d5b64faa2de8fef92a631"
+    },
+    {
+      "file": "videos/lesson010.mp4",
+      "poster": "posters/lesson010.jpg",
+      "lesson": 10,
+      "duration": 77.723,
+      "w": 2560,
+      "h": 1440,
+      "size": 44921931,
+      "md5": "3a586bbf3ac34a32a25916eec86a9356"
+    },
+    {
+      "file": "videos/lesson011.mp4",
+      "poster": "posters/lesson011.jpg",
+      "lesson": 11,
+      "duration": 94.123,
+      "w": 2560,
+      "h": 1440,
+      "size": 55014529,
+      "md5": "c83652b62bd9dcfacb95acdc145d702b"
+    },
+    {
+      "file": "videos/lesson012.mp4",
+      "poster": "posters/lesson012.jpg",
+      "lesson": 12,
+      "duration": 76.79,
+      "w": 2560,
+      "h": 1440,
+      "size": 52591754,
+      "md5": "8832cc8b5b69129fb22cde0d18804029"
+    },
+    {
+      "file": "videos/lesson013.mp4",
+      "poster": "posters/lesson013.jpg",
+      "lesson": 13,
+      "duration": 80.357,
+      "w": 2560,
+      "h": 1440,
+      "size": 58421115,
+      "md5": "1da77e41bda3e670cf9bfc4eeb0c5402"
+    },
+    {
+      "file": "videos/lesson014.mp4",
+      "poster": "posters/lesson014.jpg",
+      "lesson": 14,
+      "duration": 68.79,
+      "w": 2560,
+      "h": 1440,
+      "size": 49664776,
+      "md5": "6b8e4b3d00d9dac777eaaa7dd30c41b3"
+    },
+    {
+      "file": "videos/lesson015.mp4",
+      "poster": "posters/lesson015.jpg",
+      "lesson": 15,
+      "duration": 81.857,
+      "w": 2560,
+      "h": 1440,
+      "size": 42345564,
+      "md5": "174c5ffc76a0e5bf899c22c1ef529131"
+    },
+    {
+      "file": "videos/lesson016.mp4",
+      "poster": "posters/lesson016.jpg",
+      "lesson": 16,
+      "duration": 67.657,
+      "w": 2560,
+      "h": 1440,
+      "size": 45264652,
+      "md5": "c1651ed338e610e91b26645e9a2f4461"
+    },
+    {
+      "file": "videos/lesson017.mp4",
+      "poster": "posters/lesson017.jpg",
+      "lesson": 17,
+      "duration": 84.79,
+      "w": 2560,
+      "h": 1440,
+      "size": 55993579,
+      "md5": "32cb8e43a5cd9cfb3e4805caaa14d4c5"
+    }
+  ]
+}
